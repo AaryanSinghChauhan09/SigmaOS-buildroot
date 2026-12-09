@@ -1,5 +1,11 @@
 //! buildroot — backend-dispatch library.
+//!
+//! Plus a BR2 defconfig model: fragment parsing (`KEY=y`, quoted
+//! strings, `# KEY is not set`), `source` include resolution,
+//! ordered fragment merging, and oldconfig-style diffs.
 #![forbid(unsafe_code)]
+
+pub mod defconfig;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
