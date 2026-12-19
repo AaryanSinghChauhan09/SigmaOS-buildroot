@@ -1,6 +1,6 @@
 ---
 name: sigmaos-buildroot-maintenance
-description: Maintain SigmaOS-buildroot (system): Buildroot
+description: "Maintain SigmaOS-buildroot (system): Buildroot"
 ---
 
 # SigmaOS-buildroot Maintenance & Parity Skill
