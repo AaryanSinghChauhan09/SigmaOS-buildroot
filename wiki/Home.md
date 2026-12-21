@@ -4,7 +4,7 @@ Buildroot
 
 ## Overview
 
-`SigmaOS-buildroot` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-buildroot` — Buildroot defconfig/config-fragment merge model plus backend dispatch. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
