@@ -1,6 +1,6 @@
 # SigmaOS-buildroot
 
-- **Description:** Buildroot
+- **Description:** Buildroot defconfig/config-fragment merge model plus backend dispatch
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~448 non-empty LOC
 - **Tests:** `tests/` present
