@@ -3,7 +3,7 @@ name = "SigmaOS-buildroot"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Buildroot"
+description = "Buildroot defconfig/config-fragment merge model plus backend dispatch"
 upstream = []
 
 [contract]
