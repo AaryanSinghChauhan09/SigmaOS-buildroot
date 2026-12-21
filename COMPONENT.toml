@@ -7,7 +7,7 @@ description = "Buildroot defconfig/config-fragment merge model plus backend disp
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-buildroot"]
 depends_on = []
 
 [maturity]
