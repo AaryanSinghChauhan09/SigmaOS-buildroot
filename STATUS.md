@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Buildroot
+- **Description:** Buildroot defconfig/config-fragment merge model plus backend dispatch
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-buildroot` · Version `0.1.0` · Kind `development` · Category `Development`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
