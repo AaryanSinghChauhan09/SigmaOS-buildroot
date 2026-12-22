@@ -4,7 +4,7 @@ Buildroot
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-buildroot`
 - **Maturity:** Implemented
 - **Language:** rust
 
